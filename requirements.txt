@@ -1,0 +1,30 @@
+# Core Python and Data Processing
+numpy
+pandas
+tqdm
+
+# Machine Learning
+torch
+sentence-transformers
+
+# Information Retrieval
+faiss-cpu
+rank-bm25
+
+# Document Processing
+pymupdf
+
+# Backend
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+
+# Configuration and Validation
+pydantic
+pyyaml
+python-dotenv
+
+# Testing
+pytest
