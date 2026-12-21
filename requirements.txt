@@ -13,6 +13,7 @@ rank-bm25
 
 # Document Processing
 pymupdf
+pypdf
 
 # Backend
 fastapi

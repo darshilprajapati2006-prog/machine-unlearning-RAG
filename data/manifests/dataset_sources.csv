@@ -1,0 +1,6 @@
+dataset,role,source_url,license,version,status
+BEIR SciFact,retrieval corpus and benchmark,https://github.com/allenai/scifact,VERIFY,VERIFY,proposed
+TOFU,LLM unlearning benchmark,https://huggingface.co/datasets/locuslab/TOFU,MIT,VERIFY,optional
+MUSE,LLM unlearning benchmark,https://muse-bench.github.io/,VERIFY,VERIFY,optional
+Natural Questions,QA benchmark,https://ai.google.com/research/NaturalQuestions/download,CC BY-SA 3.0,VERIFY,optional
+HotpotQA,multi-hop QA benchmark,https://github.com/hotpotqa/hotpot,VERIFY,VERIFY,optional

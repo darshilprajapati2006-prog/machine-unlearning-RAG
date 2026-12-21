@@ -1,0 +1,35 @@
+{
+    "dataset": "BEIR SciFact",
+    "corpus": {
+        "file": "data/raw/scifact/scifact/corpus.jsonl",
+        "total_records": 5183,
+        "valid_records": 5183,
+        "invalid_records": 0,
+        "duplicate_ids": [],
+        "errors": []
+    },
+    "queries": {
+        "file": "data/raw/scifact/scifact/queries.jsonl",
+        "total_records": 1109,
+        "valid_records": 1109,
+        "invalid_records": 0,
+        "duplicate_ids": [],
+        "errors": []
+    },
+    "train_qrels": {
+        "file": "data/raw/scifact/scifact/qrels/train.tsv",
+        "total_records": 919,
+        "valid_records": 919,
+        "invalid_records": 0,
+        "duplicate_pairs": [],
+        "errors": []
+    },
+    "test_qrels": {
+        "file": "data/raw/scifact/scifact/qrels/test.tsv",
+        "total_records": 339,
+        "valid_records": 339,
+        "invalid_records": 0,
+        "duplicate_pairs": [],
+        "errors": []
+    }
+}

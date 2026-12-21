@@ -1,0 +1,17 @@
+{
+    "dataset": "scifact",
+    "input_file": "data/processed/scifact/identified_corpus.jsonl",
+    "output_file": "data/processed/chunks/scifact_chunks.jsonl",
+    "chunk_size_characters": 1000,
+    "chunk_overlap_characters": 150,
+    "splitting_strategy": "sentence_aware",
+    "total_documents": 5183,
+    "processed_documents": 5183,
+    "invalid_documents": 0,
+    "total_chunks": 10627,
+    "unique_chunks": 10627,
+    "duplicate_chunks": 0,
+    "average_chunks_per_document": 2.05,
+    "status": "PASSED",
+    "errors": []
+}

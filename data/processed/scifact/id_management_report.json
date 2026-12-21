@@ -1,0 +1,15 @@
+{
+    "dataset": "scifact",
+    "input_file": "data/processed/scifact/cleaned_corpus.jsonl",
+    "output_file": "data/processed/scifact/identified_corpus.jsonl",
+    "total_records": 5183,
+    "processed_records": 5183,
+    "invalid_records": 0,
+    "unique_document_ids": 5183,
+    "duplicate_ids": 0,
+    "duplicate_id_values": [],
+    "checksum_algorithm": "SHA-256",
+    "id_algorithm": "SHA-256",
+    "status": "PASSED",
+    "errors": []
+}

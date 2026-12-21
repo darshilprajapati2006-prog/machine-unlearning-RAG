@@ -1,0 +1,20 @@
+{
+    "dataset": "local_research_documents",
+    "timestamp": "2026-12-20T18:50:24.566676+00:00",
+    "input_directories": {
+        "pdf": "data/raw/pdf",
+        "txt": "data/raw/txt"
+    },
+    "output_file": "data/processed/extracted/documents.jsonl",
+    "total_files": 2,
+    "processed_files": 2,
+    "failed_files": 0,
+    "pdf_documents": 1,
+    "txt_documents": 1,
+    "unique_document_ids": 2,
+    "duplicate_document_ids": 0,
+    "id_algorithm": "SHA-256",
+    "checksum_algorithm": "SHA-256",
+    "status": "PASSED",
+    "errors": []
+}

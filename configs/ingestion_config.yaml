@@ -1,0 +1,66 @@
+
+# ==================================================
+# MACHINE UNLEARNING RAG
+# INGESTION CONFIGURATION
+# ==================================================
+
+project:
+  name: "Machine Unlearning RAG"
+  version: "1.0.0"
+  config_version: "1.0"
+
+dataset:
+  name: "local_research_documents"
+
+  input:
+    pdf_directory: "data/raw/pdf"
+    txt_directory: "data/raw/txt"
+
+  output:
+    extracted: "data/processed/extracted/documents.jsonl"
+    cleaned: "data/processed/extracted/cleaned_documents.jsonl"
+    chunks: "data/processed/chunks/local_research_chunks.jsonl"
+    validation: "data/processed/validation"
+
+document_processing:
+  supported_formats:
+    - pdf
+    - txt
+
+  encoding: "utf-8"
+  skip_empty_documents: true
+
+  id:
+    algorithm: "SHA-256"
+
+  checksum:
+    algorithm: "SHA-256"
+
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 150
+  separator: "\n"
+
+metadata:
+  timestamp_timezone: "UTC"
+  include_source_path: true
+  include_file_type: true
+  include_checksum: true
+
+validation:
+  enabled: true
+  check_duplicate_document_ids: true
+  check_duplicate_chunk_ids: true
+  validate_document_schema: true
+  validate_chunk_schema: true
+
+reproducibility:
+  deterministic_ids: true
+  deterministic_chunking: true
+  preserve_input_order: true
+  random_seed: 42
+
+reports:
+  unit_tests: "data/processed/validation/unit_test_report.json"
+  data_validation: "data/processed/validation/data_validation_report.json"
+  reproducibility: "data/processed/validation/reproducibility_report.json"

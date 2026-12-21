@@ -1,0 +1,9 @@
+{
+    "input_file": "data/raw/scifact/scifact/corpus.jsonl",
+    "output_file": "data/processed/scifact/cleaned_corpus.jsonl",
+    "total_records": 5183,
+    "changed_records": 69,
+    "unchanged_records": 5114,
+    "empty_text_records": 0,
+    "status": "COMPLETED"
+}

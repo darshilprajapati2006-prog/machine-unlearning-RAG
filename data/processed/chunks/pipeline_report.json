@@ -1,0 +1,14 @@
+{
+    "pipeline": "Machine Unlearning RAG",
+    "timestamp": "2026-12-20T18:50:24.580773+00:00",
+    "input_documents": 2,
+    "processed_documents": 2,
+    "total_chunks": 80,
+    "unique_chunks": 80,
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "output_file": "data/processed/chunks/local_research_chunks.jsonl",
+    "schema_validation": "PASSED",
+    "status": "PASSED",
+    "errors": []
+}

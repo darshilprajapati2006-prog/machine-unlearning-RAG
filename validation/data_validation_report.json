@@ -1,0 +1,358 @@
+{
+    "project": "Machine Unlearning RAG",
+    "validation_type": "Data Validation",
+    "generated_at": "2026-12-21T04:11:46.929439+00:00",
+    "files": {
+        "scifact_cleaned": {
+            "path": "data/processed/scifact/cleaned_corpus.jsonl",
+            "record_count": 5183,
+            "checks": {
+                "file_exists": {
+                    "status": "PASSED",
+                    "details": {}
+                },
+                "valid_jsonl": {
+                    "status": "PASSED",
+                    "details": {
+                        "records_read": 5183,
+                        "invalid_lines": []
+                    }
+                },
+                "required_fields": {
+                    "status": "PASSED",
+                    "details": {
+                        "required_fields": [
+                            "_id",
+                            "title",
+                            "text",
+                            "metadata"
+                        ],
+                        "invalid_records": [],
+                        "invalid_count": 0
+                    }
+                },
+                "non_empty_text": {
+                    "status": "PASSED",
+                    "details": {
+                        "text_field": "text",
+                        "empty_or_invalid_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "metadata_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "invalid_metadata_count": 0,
+                        "invalid_record_indices": []
+                    }
+                }
+            }
+        },
+        "scifact_identified": {
+            "path": "data/processed/scifact/identified_corpus.jsonl",
+            "record_count": 5183,
+            "checks": {
+                "file_exists": {
+                    "status": "PASSED",
+                    "details": {}
+                },
+                "valid_jsonl": {
+                    "status": "PASSED",
+                    "details": {
+                        "records_read": 5183,
+                        "invalid_lines": []
+                    }
+                },
+                "required_fields": {
+                    "status": "PASSED",
+                    "details": {
+                        "required_fields": [
+                            "_id",
+                            "title",
+                            "text",
+                            "metadata",
+                            "doc_id",
+                            "checksum"
+                        ],
+                        "invalid_records": [],
+                        "invalid_count": 0
+                    }
+                },
+                "non_empty_text": {
+                    "status": "PASSED",
+                    "details": {
+                        "text_field": "text",
+                        "empty_or_invalid_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "metadata_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "invalid_metadata_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "unique_document_ids": {
+                    "status": "PASSED",
+                    "details": {
+                        "id_field": "doc_id",
+                        "total_records": 5183,
+                        "missing_ids": 0,
+                        "unique_ids": 5183,
+                        "duplicate_id_count": 0,
+                        "duplicate_examples": {}
+                    }
+                },
+                "sha256_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "fields_checked": [
+                            "doc_id",
+                            "checksum"
+                        ],
+                        "invalid_count": 0,
+                        "invalid_examples": []
+                    }
+                }
+            }
+        },
+        "extracted_documents": {
+            "path": "data/processed/extracted/documents.jsonl",
+            "record_count": 2,
+            "checks": {
+                "file_exists": {
+                    "status": "PASSED",
+                    "details": {}
+                },
+                "valid_jsonl": {
+                    "status": "PASSED",
+                    "details": {
+                        "records_read": 2,
+                        "invalid_lines": []
+                    }
+                },
+                "required_fields": {
+                    "status": "PASSED",
+                    "details": {
+                        "required_fields": [
+                            "_id",
+                            "title",
+                            "source",
+                            "file_type",
+                            "text",
+                            "metadata",
+                            "doc_id",
+                            "checksum"
+                        ],
+                        "invalid_records": [],
+                        "invalid_count": 0
+                    }
+                },
+                "non_empty_text": {
+                    "status": "PASSED",
+                    "details": {
+                        "text_field": "text",
+                        "empty_or_invalid_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "metadata_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "invalid_metadata_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "unique_document_ids": {
+                    "status": "PASSED",
+                    "details": {
+                        "id_field": "doc_id",
+                        "total_records": 2,
+                        "missing_ids": 0,
+                        "unique_ids": 2,
+                        "duplicate_id_count": 0,
+                        "duplicate_examples": {}
+                    }
+                },
+                "sha256_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "fields_checked": [
+                            "doc_id",
+                            "checksum"
+                        ],
+                        "invalid_count": 0,
+                        "invalid_examples": []
+                    }
+                }
+            }
+        },
+        "scifact_chunks": {
+            "path": "data/processed/chunks/scifact_chunks.jsonl",
+            "record_count": 10627,
+            "checks": {
+                "file_exists": {
+                    "status": "PASSED",
+                    "details": {}
+                },
+                "valid_jsonl": {
+                    "status": "PASSED",
+                    "details": {
+                        "records_read": 10627,
+                        "invalid_lines": []
+                    }
+                },
+                "required_fields": {
+                    "status": "PASSED",
+                    "details": {
+                        "required_fields": [
+                            "chunk_id",
+                            "doc_id",
+                            "chunk_index",
+                            "chunk_text",
+                            "text",
+                            "metadata"
+                        ],
+                        "invalid_records": [],
+                        "invalid_count": 0
+                    }
+                },
+                "non_empty_chunk_text": {
+                    "status": "PASSED",
+                    "details": {
+                        "text_field": "chunk_text",
+                        "empty_or_invalid_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "unique_chunk_ids": {
+                    "status": "PASSED",
+                    "details": {
+                        "id_field": "chunk_id",
+                        "total_records": 10627,
+                        "missing_ids": 0,
+                        "unique_ids": 10627,
+                        "duplicate_id_count": 0,
+                        "duplicate_examples": {}
+                    }
+                },
+                "chunk_positions": {
+                    "status": "PASSED",
+                    "details": {
+                        "invalid_position_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "sha256_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "fields_checked": [
+                            "chunk_id",
+                            "doc_id",
+                            "source_checksum",
+                            "chunk_checksum"
+                        ],
+                        "invalid_count": 0,
+                        "invalid_examples": []
+                    }
+                },
+                "document_references": {
+                    "status": "PASSED",
+                    "details": {
+                        "document_file": "scifact_identified",
+                        "missing_reference_count": 0,
+                        "invalid_chunk_indices": []
+                    }
+                }
+            }
+        },
+        "local_chunks": {
+            "path": "data/processed/chunks/local_research_chunks.jsonl",
+            "record_count": 80,
+            "checks": {
+                "file_exists": {
+                    "status": "PASSED",
+                    "details": {}
+                },
+                "valid_jsonl": {
+                    "status": "PASSED",
+                    "details": {
+                        "records_read": 80,
+                        "invalid_lines": []
+                    }
+                },
+                "required_fields": {
+                    "status": "PASSED",
+                    "details": {
+                        "required_fields": [
+                            "chunk_id",
+                            "doc_id",
+                            "chunk_index",
+                            "text",
+                            "start_char",
+                            "end_char",
+                            "metadata"
+                        ],
+                        "invalid_records": [],
+                        "invalid_count": 0
+                    }
+                },
+                "non_empty_chunk_text": {
+                    "status": "PASSED",
+                    "details": {
+                        "text_field": "text",
+                        "empty_or_invalid_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "unique_chunk_ids": {
+                    "status": "PASSED",
+                    "details": {
+                        "id_field": "chunk_id",
+                        "total_records": 80,
+                        "missing_ids": 0,
+                        "unique_ids": 80,
+                        "duplicate_id_count": 0,
+                        "duplicate_examples": {}
+                    }
+                },
+                "chunk_positions": {
+                    "status": "PASSED",
+                    "details": {
+                        "invalid_position_count": 0,
+                        "invalid_record_indices": []
+                    }
+                },
+                "sha256_format": {
+                    "status": "PASSED",
+                    "details": {
+                        "fields_checked": [
+                            "chunk_id",
+                            "doc_id",
+                            "source_checksum",
+                            "chunk_checksum"
+                        ],
+                        "invalid_count": 0,
+                        "invalid_examples": []
+                    }
+                },
+                "document_references": {
+                    "status": "PASSED",
+                    "details": {
+                        "document_file": "extracted_documents",
+                        "missing_reference_count": 0,
+                        "invalid_chunk_indices": []
+                    }
+                }
+            }
+        }
+    },
+    "summary": {
+        "total_files": 5,
+        "existing_files": 5,
+        "total_records": 21075,
+        "failed_checks": 0
+    },
+    "status": "PASSED"
+}

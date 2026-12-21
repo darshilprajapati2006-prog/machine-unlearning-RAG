@@ -1,0 +1,16 @@
+Machine Unlearning and Retrieval Augmented Generation
+
+Machine unlearning is an emerging research area that focuses
+on removing the influence of specific training data from
+machine learning models.
+
+Retrieval Augmented Generation (RAG) combines information
+retrieval with generative language models.
+
+A RAG system typically contains document ingestion,
+text cleaning, document chunking, embedding generation,
+vector database storage and retrieval.
+
+The objective is to improve factual accuracy and allow
+language models to access external knowledge sources.
+
